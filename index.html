@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Intanto: Watch, read and play with friends</title>
+<meta name="description" content="A social app for the shows, anime, movies, books, webtoons, games and music you're into. See which friends are at the same point as you, and talk about it without spoilers.">
+<meta property="og:title" content="Intanto: Watch, read and play with friends">
+<meta property="og:description" content="A social app for the shows, anime, movies, books, webtoons, games and music you're into. See which friends are at the same point as you, and talk about it without spoilers.">
+<meta property="og:image" content="https://rjmallik.github.io/Intanto/icon.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a class="name" href="./"><img src="icon.png" alt="" width="44" height="44">Intanto</a>
+<h1>Watch, read and play with your friends.</h1>
+<p class="lede">Intanto is a social app for the shows, anime, movies, books, webtoons, games and music you're into. See who's at the same point as you, and talk about it. Friends' posts stay hidden until you get there.</p>
+<p><a class="button" href="https://apps.apple.com/us/app/id6851493276">Download on the App Store</a></p>
+
+<div class="shots">
+<img src="screenshots/1_for-you.jpg" width="506" height="1100" alt="The For You feed, with a photo a friend posted at the same episode as you">
+<img src="screenshots/2_comments.jpg" width="506" height="1100" alt="A thread of posts and replies about an episode you have seen">
+<img src="screenshots/3_title.jpg" width="506" height="1100" alt="Where you are in a show, and which friends are in it">
+<img src="screenshots/4_shelf.jpg" width="506" height="1100" alt="A shelf with a top 3 and the titles you're in the middle of">
+<img src="screenshots/5_profile.jpg" width="506" height="1100" alt="A profile with a top 3 and what you're on now">
+</div>
+
+<section class="demo" aria-labelledby="try">
+<h2 id="try">Try it: no spoilers</h2>
+<p>Maya is one episode ahead of you.</p>
+<div class="point"><div><small>You're at</small><strong id="at">S2E4</strong></div><button id="next" type="button">+1 ep</button></div>
+<div class="note"><small>Maya at S2E3</small><span>Nobody in this office has ever had a normal conversation.</span></div>
+<div id="later" aria-live="polite"></div>
+</section>
+
+<h2>Be there together</h2>
+<ul>
+<li>See which friends are in the same title, and who is right where you are</li>
+<li>Post about any episode, chapter or scene you've reached. Friends find it when they catch up</li>
+<li>Add photos, short videos, and links from YouTube, TikTok and Instagram</li>
+<li>Reply, react, and start your own thread</li>
+<li>Posts past your point are never sent to your phone, so there's nothing to scroll past</li>
+</ul>
+
+<h2>Show what you're into</h2>
+<ul>
+<li>A profile with your top 3, what you're on now and what you've finished</li>
+<li>Make lists to share, like “Comfort rewatches”</li>
+<li>Rate what you finish</li>
+<li>Shows, anime, movies, books, webtoons, games and music, all in one place</li>
+</ul>
+
+<h2>Keep up without the work</h2>
+<ul>
+<li>One tap when you finish an episode, chapter or part</li>
+<li>Bring in what you already have from an export file, a pasted list or screenshots</li>
+<li>Connect Apple Music, Letterboxd, ListenBrainz or Open Library, and your shelf keeps itself up to date</li>
+<li>Tag where you watch, read or play, and jump straight there</li>
+</ul>
+
+<h2>You choose who sees it</h2>
+<ul>
+<li>Friends only by default. Only friends you accept can see your shelf</li>
+<li>Share a single post with everyone when you want to. No public profiles, no follower counts</li>
+<li>Choose what friends hear about: everything, only starts and finishes, only what you post, or nothing</li>
+<li>Keep any title to yourself</li>
+</ul>
+
+<p class="plain">Block or report anyone, and delete your account any time. Dark mode. Free, with no ads.</p>
+
+<h2>Links</h2>
+<div class="links">
+<a href="support.html"><b>Support</b><span>Help and contact</span></a>
+<a href="privacy.html"><b>Privacy Policy</b><span>What we collect and why</span></a>
+<a href="terms.html"><b>Terms of Use</b><span>The rules for using Intanto</span></a>
+</div>
+<script>
+(function () {
+  var at = document.getElementById("at"), next = document.getElementById("next"), later = document.getElementById("later"), seen = false;
+  next.addEventListener("click", function () {
+    seen = !seen;
+    at.textContent = seen ? "S2E5" : "S2E4";
+    next.textContent = seen ? "Start over" : "+1 ep";
+    later.innerHTML = seen ? '<div class="note"><small>Maya at S2E5</small><span>Tell me when you get here, I need to talk about it.</span></div>' : "";
+  });
+})();
+</script>
+<footer>&copy; 2026 Intanto. Support: <a href="mailto:meanwhileappsupport@gmail.com">meanwhileappsupport@gmail.com</a></footer>
+</main>
+</body>
+</html>
